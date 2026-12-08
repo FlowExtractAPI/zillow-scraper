@@ -51,6 +51,7 @@ A small run fee when the Actor starts, then a per-property charge for each listi
 - **1,000 listings** cost about **$2** on the FREE plan price and **$1** on GOLD (+ the run fee); on BRONZE the total is $1.605.
 - Nothing is charged for pages that return nothing, for duplicates, or for out-of-area rows.
 - Set `maxResults`, or a maximum spend on the run: the Actor subtracts the run fee and then collects only what your limit covers, stopping at a planned number.
+- The "Property Listing" event text on the Pricing tab still says there is no per-run start fee. That sentence is outdated and Apify does not let us edit it; the $0.005 Actor start fee in the table above applies to every run.
 
 ## Input and output examples
 
